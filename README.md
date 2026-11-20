@@ -1,6 +1,6 @@
 # I'm Mohanasundaram 👋
 
--QA Automation Test Engineer with 4.4+ years of experience in Automation
+-QA Automation Test Engineer with 4.8+ years of experience in Automation
 Testing on Web-based / Client-server applications and systems in Banking industries.
 
 -Proficient in testing on Client/Server and Web-Based and Mobile Applications using Selenium
@@ -33,9 +33,9 @@ Cases, Test Scripts on various test environments and interacting with developmen
   Percentage: 77.7%
 
 ## 🚀 Technical Skills
--Testing Tools: Selenium WebDriver.
+-Testing Tools: Playwright, Selenium WebDriver.
 
--Programming Languages: Java.
+-Programming Languages: TypeScript, Java.
 
 -Testing Frameworks: Data Driven, Hybrid Framework (using Page Object Model), TestNG.
 
@@ -45,7 +45,7 @@ Cases, Test Scripts on various test environments and interacting with developmen
 
 -Test Management Tools: JIRA, YouTrack, Testrail, 
 
--IDEs: Eclipse 
+-IDEs: VS Code, Eclipse 
 
 -Operating System: Windows, Linux, MacOS
 
